@@ -1,0 +1,62 @@
+# ===== Java =====
+*.class
+*.jar
+*.war
+*.ear
+*.log
+*.iml
+target/
+build/
+
+# ===== Maven =====
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.jar
+
+# ===== Spring Boot =====
+*.pid
+*.addrbook
+application-local.yml
+
+# ===== Node.js =====
+node_modules/
+dist/
+.npm
+.yarn/
+
+# ===== Vue / Vite =====
+*.local
+
+# ===== IDE =====
+.idea/
+*.iws
+*.ipr
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.vscode/
+*.code-workspace
+
+# ===== OS =====
+.DS_Store
+Thumbs.db
+desktop.ini
+ehthumbs.db
+
+# ===== Temporary =====
+*.tmp
+*.bak
+*.swp
+*~
+
+# ===== Documentation Generation Scripts =====
+generate_api_doc.py
+convert_to_pdf.py
+convert_pdf_vbs.py
+do_pdf.vbs
+api_doc.docx
+api_doc.pdf
+
+# ===== Prototype Design (Chinese-named originals) =====
+原型设计-*/
